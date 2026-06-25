@@ -1,0 +1,7 @@
+.env
+config/google_credentials.json
+__pycache__/
+*.pyc
+.webui_secret_key
+life-project-500503-9dd204512461.json
+render.yaml
